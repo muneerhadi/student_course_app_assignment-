@@ -1,16 +1,56 @@
-# flutter_lab_4
+# 📱 Student Course App
 
-A new Flutter project.
+A simple Flutter application built for learning core Material Design widgets.
 
-## Getting Started
+## 📋 About The App
 
-This project is a starting point for a Flutter application.
+This app demonstrates the following Flutter widgets:
+- `Scaffold` - Main page structure
+- `AppBar` - Top navigation bar with actions
+- `BottomNavigationBar` - Bottom tab navigation
+- `Drawer` - Side menu navigation
+- `FloatingActionButton` - Primary action button
+- `ListView` - Scrollable course list
+- `GridView` - Categories grid display
+- `TextField` - User input for student name
+- `Container`, `SizedBox`, `ClipRRect` - Layout and styling
+- `RichText` - Styled text display
 
-A few resources to get you started if this is your first Flutter project:
+## 📱 Features
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+- **Home Tab** - Welcome card with categories grid
+- **Courses Tab** - List of available courses
+- **Profile Tab** - Enter and display student name
+- **Side Drawer** - Navigation menu
+- **FAB** - Submit course ideas
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## 🛠️ Built With
+
+- Flutter SDK
+- Dart
+- Material Design
+
+## 🚀 Getting Started
+
+### Prerequisites
+- Flutter SDK installed
+- Android Studio / VS Code
+
+### Installation
+
+1. Clone the repository
+```bash
+   git clone https://github.com/YOUR_USERNAME/student_course_app.git
+```
+2. Navigate to project folder
+```bash
+cd student_course_app
+```
+4. Get dependencies
+```bash
+flutter pub get
+```
+6. Run the app
+```bash
+flutter run
+
